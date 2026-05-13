@@ -1,0 +1,131 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap");
+
+:root {
+  --text-color: rgba(20, 28, 36, 1);
+  --hint-text-color: #637083;
+  --border-color: #ced2da;
+  --primary-color: #2478ff;
+  --text-secondary: #344051;
+  --background-color: #fff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: var(--background-color);
+}
+
+.auth-wrapper {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  min-height: 100vh;
+  background-color: var(--background-color);
+  padding-inline: 240px;
+  padding-top: 100px;
+  font-family: "Inter", sans-serif;
+}
+
+.auth-card {
+  width: 100%;
+  width: 460px;
+}
+
+h2 {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 32px;
+  color: var(--text-color);
+  margin-bottom: 8px;
+}
+
+p {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  color: var(--text-color);
+  margin-bottom: 24px;
+  max-width: 300px;
+}
+
+.input-group {
+  margin-bottom: 24px;
+}
+
+.auth-input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  outline: none;
+  font-size: 16px;
+  font-family: "Inter", sans-serif;
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+.auth-input::placeholder {
+  color: var(--hint-text-color);
+  opacity: 1;
+}
+
+.auth-input:disabled {
+  background-color: var(--background-color);
+  color: var(--hint-text-color);
+  cursor: not-allowed;
+}
+
+.auth-input:focus {
+  border-color: var(--primary-color);
+}
+
+.button-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 350px;
+}
+.resend-block {
+  display: flex;
+  justify-content: center;
+  margin-top: 12px;
+}
+
+.timer-text {
+  font-size: 14px;
+  color: var(--hint-text-color);
+}
+
+.resend-btn {
+  background: none;
+  border: none;
+  color: var(--text-color);
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 0;
+  text-decoration: none;
+}
+
+.auth-button {
+  justify-content: center;
+  width: 330px;
+  padding-block: 16px;
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 40px;
+  margin-bottom: 12px;
+}
+
+.error-message {
+  color: #ff4d4f;
+  font-size: 13px;
+  margin-top: 6px;
+  display: block;
+}
